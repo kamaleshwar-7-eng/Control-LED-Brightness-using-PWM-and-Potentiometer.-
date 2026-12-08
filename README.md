@@ -106,11 +106,14 @@ void loop() {
 
 # Output
 
-<img width="1280" height="717" alt="03cb55ca-69f0-4f48-891b-bba81c2da83c" src="https://github.com/user-attachments/assets/63ba6bf3-1d14-4c58-a92f-3b1e15d97de1" />
+## Potentiometer at lowest point 0: Led OFF:
 <img width="1280" height="717" alt="5544cf6b-cb42-4da7-b018-a36f5c5c66fa" src="https://github.com/user-attachments/assets/f14050b2-cd13-4659-a818-8bead7437872" />
+
+## Potentiometer at medium point 511: Led at Medium Brightness:
 <img width="1280" height="717" alt="b500ed80-f236-4f41-be2e-b3cd6c4ee70a" src="https://github.com/user-attachments/assets/7d649145-d326-4be1-8582-c2221c827c1b" />
 
-
+## Potentiometer at high point 1023: Led at Max Brightness:
+<img width="1280" height="717" alt="03cb55ca-69f0-4f48-891b-bba81c2da83c" src="https://github.com/user-attachments/assets/63ba6bf3-1d14-4c58-a92f-3b1e15d97de1" />
 
 
 
